@@ -9,4 +9,4 @@
 | excludeOne | boolean | Whether to exclude the number 1. |
 
 #### Returns
-An array with all found dividers.
+An `array` with all found dividers.
