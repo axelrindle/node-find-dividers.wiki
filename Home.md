@@ -1,3 +1,4 @@
+## API
 ### `function dividers(n, excludeOne = false)`
 > Finds all dividers for a given number.
 
